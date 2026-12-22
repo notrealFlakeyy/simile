@@ -1,3 +1,6 @@
+import '@fontsource-variable/newsreader/wght.css'
+import '@fontsource-variable/newsreader/wght-italic.css'
+import '@fontsource-variable/dm-sans/wght.css'
 import { type Metadata } from 'next'
 import '@/styles/tailwind.css'
 

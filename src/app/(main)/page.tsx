@@ -1,4 +1,3 @@
-import { Logo } from '@/components/Logo'
 export const metadata = { title: 'Hälsa ur ett större perspektiv | Simile' }
 export default function Page() {
   return (
@@ -6,13 +5,12 @@ export default function Page() {
       <section className="welcome">
         <div className="site-width">
           <div>
-            <Logo />
             <h1>
               Att förstå.
               <br />
               Att lyssna.
               <br />
-              Att vara nyfiken.
+              <em>Att vara nyfiken.</em>
             </h1>
             <p>
               Jag tror att det börjar med att ge utrymme åt det vi ännu inte
@@ -45,7 +43,9 @@ export default function Page() {
             <a href="/manniskor.html">Så går ett besök till</a>
           </div>
         </section>
-        <section className="directory">
+      </div>
+      <section className="paths">
+        <div className="site-width">
           <small>SIMILE · MOTTAGNING OCH KUNSKAP</small>
           <a className="row" href="/manniskor.html">
             <h3>För människor</h3>
@@ -67,8 +67,8 @@ export default function Page() {
             <span>Tankar, frågor och fördjupning kring hälsa.</span>
             <span>Läs mer</span>
           </a>
-        </section>
-      </div>
+        </div>
+      </section>
       <section className="contact">
         <div className="site-width contact-content">
           <div>

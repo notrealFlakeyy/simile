@@ -1,13 +1,18 @@
 import { Button } from '@/components/Button'
 import { Container } from '@/components/Container'
-import { Logo } from '@/components/Logo'
 
 export function Header() {
   return (
     <header>
-      <Container className="flex items-center justify-between py-5">
-        <Logo />
-        <Button href="https://slotti.fi/booking/simillimum/#/">Boka Här</Button>
+      <Container>
+        <nav>
+          <a href="#about-me">Om mig</a>
+          <a href="#services">Mina tjänster</a>
+          <a href="#contact">Kontakta mig!</a>
+          <Button href="https://slotti.fi/booking/simillimum/#/">
+            Boka Här
+          </Button>
+        </nav>
       </Container>
     </header>
   )

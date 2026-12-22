@@ -1,7 +1,4 @@
-import Image from 'next/image'
 import { Container } from '@/components/Container'
-import remedies from '@/images/logos/homeopati1.jpg'
-import dog from '@/images/logos/homeopati3.jpg'
 
 const services = [
   {
@@ -53,14 +50,12 @@ export function Services() {
             hälsa och välbefinnande. Välj den som passar dig bäst och låt oss
             tillsammans skapa en plan för att stärka din hälsa.
           </p>
-          <Image src={remedies} alt="" sizes="(min-width: 900px) 32vw, 95vw" />
         </div>
         <div>
           {services.map((service) => (
-            <details key={service.id} open={service.id === 1}>
+            <details key={service.id}>
               <summary>{service.title}</summary>
               <p>{service.description}</p>
-              {service.id === 6 && <Image src={dog} alt={service.title} />}
             </details>
           ))}
         </div>

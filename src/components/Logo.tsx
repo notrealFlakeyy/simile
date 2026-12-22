@@ -2,9 +2,9 @@ export function Logo() {
   return (
     <svg
       className="wordmark"
-      viewBox="0 0 260 105"
+      viewBox="0 0 260 120"
       role="img"
-      aria-label="Simile Logo"
+      aria-label="Simile – Homeopati · BICOM bioresonans"
     >
       <g fill="none" stroke="#ad9875" strokeWidth=".8">
         <circle cx="130" cy="21" r="19" strokeDasharray="22 6 36 5 50" />
@@ -31,6 +31,16 @@ export function Logo() {
           lengthAdjust="spacing"
         >
           SIMILE
+        </text>
+        <text
+          x="130"
+          y="115"
+          textAnchor="middle"
+          fontSize="8"
+          fill="#806946"
+          letterSpacing="1.1"
+        >
+          HOMEOPATI · BICOM BIORESONANS
         </text>
       </g>
     </svg>

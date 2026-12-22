@@ -2,11 +2,9 @@ import { type Metadata } from 'next'
 import '@/styles/tailwind.css'
 
 export const metadata: Metadata = {
-  title: {
-    template: '%s - DeceptiConf',
-    default: 'Simile',
-  },
-  description: 'Simile',
+  title: 'Hälsa ur ett större perspektiv | Simile',
+  description:
+    'Hos Simile finns plats för frågor, samtal och individuella möten.',
 }
 
 export default function RootLayout({

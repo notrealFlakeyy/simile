@@ -1,8 +1,17 @@
+import Image from 'next/image'
 export const metadata = { title: 'Hälsa ur ett större perspektiv | Simile' }
 export default function Page() {
   return (
     <>
       <section className="welcome">
+        <Image
+          src="/coast.webp"
+          className="coast"
+          alt=""
+          fill
+          priority
+          unoptimized
+        />
         <div className="site-width">
           <div>
             <h1>
